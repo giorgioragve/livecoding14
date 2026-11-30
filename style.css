@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-bg: #fdf8f3;
+    --color-text: #3b2a1e;
+    --color-accent: #8b4513;
+    --color-line: #e7d8c9;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.cafe {
+    max-width: 480px;
+    margin: 48px auto;
+    padding: 0 16px;
+}
+
+.cafe__title {
+    margin-bottom: 8px;
+    color: var(--color-accent);
+}
+
+.cafe__text {
+    margin-bottom: 24px;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu__item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--color-line);
+}
+
+.menu__price {
+    font-weight: 700;
+}
